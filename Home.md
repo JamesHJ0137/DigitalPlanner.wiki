@@ -1,1 +1,6 @@
-Welcome to the DigitalPlanner wiki!
+# 넓고 얇은 지식들의 저장소
+> 기획에서 PM까지 모임의 내용 정리
+기획과 PM의 업무를 해야하는 사람들을 위한 자잘한 정보모음
+
+## 기획자를 위한 PM 정보
+* [PM 입장의 기획자 역량](url)
